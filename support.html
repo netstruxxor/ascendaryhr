@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · AscendaryHR</title>
+<meta name="description" content="Get help with AscendaryHR: contact, requirements, network setup and common questions.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231B2742'/><path d='M8 50 L27 20 L35 32 L41 24 L56 50 Z' fill='%231E9C93'/><path d='M27 20 L21.5 28.6 L25 27 L28 29.5 L31 26.3 Z' fill='%23fff'/><path d='M41 24 V11' stroke='%23fff' stroke-width='2'/><path d='M41 11 L50 14 L41 17 Z' fill='%23F28C28'/></svg>">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1B2742"/><path d="M8 50 L27 20 L35 32 L41 24 L56 50 Z" fill="#1E9C93"/><path d="M27 20 L21.5 28.6 L25 27 L28 29.5 L31 26.3 Z" fill="#fff"/><path d="M41 24 V11" stroke="#fff" stroke-width="2"/><path d="M41 11 L50 14 L41 17 Z" fill="#F28C28"/></svg>AscendaryHR</a>
+<nav class="top" aria-label="Main"><a href="index.html">Home</a><a href="support.html" aria-current=page>Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</div></header>
+<main>
+<section><div class="wrap doc">
+<h1>Support</h1>
+<p class="updated">We're here to help you set up and use AscendaryHR.</p>
+
+<div class="callout"><strong>Email:</strong> <a href="mailto:support@netstruxxor.com">support@netstruxxor.com</a><br>
+Tell us what you were doing, what you expected and what happened, and include a screenshot if you can. Please don't send employees' personal information, ID documents or bank details.</div>
+
+<h2>What you need</h2>
+<ul>
+<li><strong>Your company's main HR PC (Basecamp):</strong> a 64-bit Windows 10 or Windows 11 PC that stays on during work hours.</li>
+<li><strong>Optional:</strong> a second PC as the standby, extra HR PCs (by plan), and PCs or tablets with a camera as time clock kiosks.</li>
+<li><strong>Employees:</strong> an Android phone (app coming soon to Google Play), or any web browser, including Safari on iPhone.</li>
+</ul>
+
+<h2>Network and firewall</h2>
+<p>Kiosks, HR PCs and the standby connect to Basecamp on your office network. AscendaryHR sets up its Windows Firewall rules when it's installed, for networks Windows treats as <strong>Private</strong> or <strong>Domain</strong>:</p>
+<ul>
+<li>TCP port 47210: the time server on Basecamp.</li>
+<li>UDP ports 47213 and 47214: finding Basecamp on the office network.</li>
+</ul>
+<p>If Windows treats your office network as <strong>Public</strong>, these rules don't apply. On each AscendaryHR PC, open <em>Start → Settings → Network &amp; internet</em>, click your connection (Wi-Fi or Ethernet) and set <em>Network profile type</em> to <em>Private network</em>. If you use another firewall program, or your company manages firewall settings centrally, allow <em>AscendaryHR.Desktop</em> to accept incoming connections on these ports. After pairing a standby PC, click <em>Test network access</em> on it (Settings → Standby PC) to confirm it could serve your kiosks and phones if it ever takes over.</p>
+
+<h2>Common questions</h2>
+<h3>Is there an iPhone app?</h3>
+<p>Not yet. iPhone users open your company's web timesheet in Safari, which does everything the Android app does. To open it like an app, tap the Share button, then <em>Add to Home Screen</em>.</p>
+<h3>Where are our records kept?</h3>
+<p>On your company's own PCs, encrypted. Netstruxxor doesn't receive or store them. See the <a href="privacy.html">Privacy Policy</a>.</p>
+<h3>We lost our backup password. Can you recover it?</h3>
+<p>No. Backups are encrypted with the password you set, and nobody, including Netstruxxor, can open them without it. Keep it somewhere safe, such as a password manager.</p>
+<h3>What happens if our main PC fails?</h3>
+<p>If you've paired a standby PC, it stands in for your main PC, and kiosks, phones and the web timesheet follow it. Without a standby, install AscendaryHR on a replacement PC and restore your latest backup (Backup &amp; restore).</p>
+<h3>How do we cancel?</h3>
+<p>Subscriptions are managed in your Microsoft account, under Services &amp; subscriptions. Your records stay on your PCs after cancelling.</p>
+
+<h2>Guides</h2>
+<p>Step-by-step guides for setting up your company, adding and importing employees, contracts, kiosks, phones, backups and your standby PC are coming soon.</p>
+</div></section>
+
+</main>
+<footer class="site"><div class="wrap row">
+<div>&copy; 2026 Netstruxxor LLC &middot; 2108 Sheffield St, Middletown, OH 45044</div>
+<div><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:support@netstruxxor.com">support@netstruxxor.com</a></div>
+</div></footer>
+</body>
+</html>
