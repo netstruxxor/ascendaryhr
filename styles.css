@@ -68,3 +68,14 @@ footer.site .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:w
 .small-btn{flex:none;padding:9px 14px;font-size:14px;white-space:nowrap}
 .small-btn span{opacity:.8;font-weight:400;margin-left:4px}
 @media (max-width:720px){.toc-grid{grid-template-columns:1fr}.tut{flex-wrap:wrap}.small-btn{width:100%;text-align:center}}
+
+/* resilience section */
+.failover{margin-top:28px;background:var(--navy);color:#fff;border-radius:14px;padding:26px 30px}
+.failover h3{margin:0 0 14px;font-size:20px;color:#fff}
+.failover ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
+.failover li{counter-increment:step;color:#cfd6e4;font-size:15px;line-height:1.5}
+.failover li::before{content:counter(step);display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;font-weight:700;margin-bottom:10px}
+.failover strong{color:#fff;display:block;margin-bottom:4px}
+.fine{color:var(--muted);font-size:15px;margin:18px 0 0}
+@media (max-width:860px){.failover ol{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.failover ol{grid-template-columns:1fr}}
