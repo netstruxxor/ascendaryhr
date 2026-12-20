@@ -79,3 +79,31 @@ footer.site .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:w
 .fine{color:var(--muted);font-size:15px;margin:18px 0 0}
 @media (max-width:860px){.failover ol{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.failover ol{grid-template-columns:1fr}}
+
+/* Ridgeline section */
+.ridge{background:linear-gradient(135deg,#0f2a3a 0%,#123b45 55%,#17565a 100%);color:#fff}
+.ridge h2{color:#fff}
+.ridge .sub{color:#cfe3e4}
+.eyebrow{text-transform:uppercase;letter-spacing:1px;font-size:13px;font-weight:700;color:var(--orange);margin:0 0 8px}
+.ridge-wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center}
+.ridge-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ridge .card{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14)}
+.ridge .card h3{color:#fff}
+.ridge .card p{color:#cfe3e4;font-size:15px}
+.ridge .card.urgent{border-color:var(--orange);background:rgba(242,140,40,.12)}
+.ridge-phone{display:flex;justify-content:center}
+.phone{width:300px;background:#f5f7fa;border:10px solid #0b1424;border-radius:36px;padding:0 0 14px;box-shadow:0 24px 60px rgba(0,0,0,.4);overflow:hidden}
+.phone-top{background:var(--navy);color:#fff;font-weight:700;padding:16px 18px 12px;font-size:17px}
+.post{background:#fff;margin:10px 10px 0;border-radius:12px;padding:12px 14px;border:1px solid #e3e7ee;color:#1d2433}
+.post b{display:block;font-size:14px;margin-bottom:3px}
+.post span{display:block;font-size:12.5px;color:#5b6472;line-height:1.4}
+.post .tag{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--teal);margin-bottom:4px}
+.post.alert{background:#fff4e8;border-color:var(--orange)}
+.post.alert .tag{color:#c96a0e}
+.rsvp{margin-top:8px;display:flex;gap:6px}
+.rsvp i{font-style:normal;font-size:11.5px;font-weight:600;background:var(--teal);color:#fff;border-radius:999px;padding:3px 10px}
+.rsvp i.off{background:#e8edf2;color:#5b6472}
+.react{margin-top:7px;font-size:12px;color:#5b6472}
+.confirm{margin-top:8px;display:inline-block;font-size:11.5px;font-weight:600;border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:3px 10px}
+@media (max-width:900px){.ridge-wrap{grid-template-columns:1fr}.ridge-phone{order:-1}}
+@media (max-width:560px){.ridge-grid{grid-template-columns:1fr}}
