@@ -122,3 +122,31 @@ footer.site .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:w
 .try-grid .card .btn{margin-top:auto}
 @media (max-width:720px){.try-grid{grid-template-columns:1fr}}
 @media (max-width:560px){table.plans{font-size:14px}table.plans th,table.plans td{padding:10px 8px}}
+
+/* recommended setups page */
+.roles{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.picker{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.picker a{flex:1 1 150px;text-decoration:none;border:1.5px solid var(--line);border-radius:10px;padding:10px 14px;background:#fff;color:var(--navy);line-height:1.35}
+.picker a b{display:block;font-size:16px}
+.picker a span{font-size:14px;color:var(--muted)}
+.picker a:hover{border-color:var(--teal)}
+.picker a:focus-visible{outline:3px solid rgba(30,156,147,.4);outline-offset:2px}
+.picker a[aria-current=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.picker a[aria-current=true] span{color:#cfd6e4}
+.setup{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px;margin:0 0 24px;scroll-margin-top:16px}
+.setup[hidden]{display:none}
+.setup-head{display:flex;justify-content:space-between;gap:28px;align-items:flex-start;margin-bottom:22px}
+.setup-head h3{font-size:22px}
+.setup-head p{margin:0;color:var(--muted);max-width:680px}
+.setup-head .tally{flex:none;color:var(--navy);white-space:nowrap}
+.tally b{font-size:26px;color:var(--teal-d)}
+.setup svg{display:block;width:100%;height:auto}
+.setup svg.map-n{display:none}
+.setup-foot{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line);font-size:16px}
+.setup-foot h4{margin:0 0 6px;font-size:16px;color:var(--navy)}
+.setup-foot p{margin:0;color:var(--muted)}
+.setup-foot ul{margin:0;padding-left:20px;color:var(--muted)}
+.scroll-x{overflow-x:auto}
+@media (max-width:900px){.roles{grid-template-columns:1fr 1fr}.setup-foot{grid-template-columns:1fr;gap:18px}}
+@media (max-width:700px){.setup{padding:20px 14px}.setup svg.map-w{display:none}.setup svg.map-n{display:block;max-width:440px;margin:0 auto}.setup-head{flex-direction:column;gap:8px}}
+@media (max-width:560px){.roles{grid-template-columns:1fr}.picker a{flex-basis:44%}}
